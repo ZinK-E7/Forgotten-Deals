@@ -1253,5 +1253,29 @@
     "categories": [
       "Indie"
     ]
+  },
+  "2308690": {
+    "id": "2308690",
+    "name": "Ground of Aces \u2013 The World War II Airbase Builder",
+    "discount": 35,
+    "original": "\u00a324.99",
+    "final": "\u00a316.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308690/c289011cd5a24a4856de715d8452aafef91c2f15/header.jpg?t=1793962947",
+    "url": "https://store.steampowered.com/app/2308690/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "3509380": {
+    "id": "3509380",
+    "name": "GrimKeep",
+    "discount": 35,
+    "original": "\u00a313.75",
+    "final": "\u00a38.93",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/279078e15a06e12b0065475534db7e94b0d2528c/header.jpg?t=1796051909",
+    "url": "https://store.steampowered.com/app/3509380/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
