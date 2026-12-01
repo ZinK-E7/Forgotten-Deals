@@ -1289,5 +1289,17 @@
     "categories": [
       "Survival"
     ]
+  },
+  "701160": {
+    "id": "701160",
+    "name": "Kingdom Two Crowns",
+    "discount": 80,
+    "original": "\u00a316.75",
+    "final": "\u00a33.35",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/7dafce74b4c52975691dbd4f3abc3628862b7a4f/header_alt_assets_19.jpg?t=1796041497",
+    "url": "https://store.steampowered.com/app/701160/",
+    "categories": [
+      "Survival"
+    ]
   }
 }
