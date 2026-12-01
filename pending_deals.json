@@ -906,7 +906,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
     "url": "https://store.steampowered.com/app/1562430/",
     "categories": [
-      "Indie"
+      "Indie",
+      "Horror"
     ]
   },
   "233450": {
@@ -1287,7 +1288,9 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg?t=1777456254",
     "url": "https://store.steampowered.com/app/848450/",
     "categories": [
-      "Survival"
+      "Survival",
+      "Horror",
+      "Indie"
     ]
   },
   "701160": {
@@ -1300,6 +1303,55 @@
     "url": "https://store.steampowered.com/app/701160/",
     "categories": [
       "Survival"
+    ]
+  },
+  "924970": {
+    "id": "924970",
+    "name": "Back 4 Blood",
+    "discount": 90,
+    "original": "\u00a349.99",
+    "final": "\u00a34.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924970/header.jpg?t=1793901590",
+    "url": "https://store.steampowered.com/app/924970/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "976310": {
+    "id": "976310",
+    "name": "Mortal Kombat\u00a011",
+    "discount": 90,
+    "original": "\u00a339.99",
+    "final": "\u00a33.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg?t=1780429525",
+    "url": "https://store.steampowered.com/app/976310/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "1857080": {
+    "id": "1857080",
+    "name": "The Last Starship",
+    "discount": 50,
+    "original": "\u00a315.99",
+    "final": "\u00a37.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857080/header.jpg?t=1794568417",
+    "url": "https://store.steampowered.com/app/1857080/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "552500": {
+    "id": "552500",
+    "name": "Warhammer: Vermintide 2",
+    "discount": 90,
+    "original": "\u00a323.79",
+    "final": "\u00a32.37",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg?t=1764008361",
+    "url": "https://store.steampowered.com/app/552500/",
+    "categories": [
+      "FPS"
     ]
   }
 }
