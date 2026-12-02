@@ -955,7 +955,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005010/21b86cc61625dfe9c66e964ee48040f91f72e081/header.jpg?t=1791993717",
     "url": "https://store.steampowered.com/app/2005010/",
     "categories": [
-      "Indie"
+      "Indie",
+      "FPS"
     ]
   },
   "2947440": {
@@ -1374,6 +1375,31 @@
     "final": "\u00a312.49",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2217000/f5ac707a24eb1e817b751a1bcbcc1441070b3f9d/header.jpg?t=1796164808",
     "url": "https://store.steampowered.com/app/2217000/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "602960": {
+    "id": "602960",
+    "name": "Barotrauma",
+    "discount": 50,
+    "original": "\u00a329.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/0ca63d888fb17c76fdff740d4baa64744d51463b/header_alt_assets_23.jpg?t=1796220684",
+    "url": "https://store.steampowered.com/app/602960/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "1296610": {
+    "id": "1296610",
+    "name": "Peglin",
+    "discount": 40,
+    "original": "\u00a313.29",
+    "final": "\u00a37.97",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/header.jpg?t=1779945876",
+    "url": "https://store.steampowered.com/app/1296610/",
     "categories": [
       "Indie"
     ]
