@@ -1576,5 +1576,31 @@
     "categories": [
       "Indie"
     ]
+  },
+  "221100": {
+    "id": "221100",
+    "name": "DayZ",
+    "discount": 55,
+    "original": "\u00a339.99",
+    "final": "\u00a317.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+    "url": "https://store.steampowered.com/app/221100/",
+    "categories": [
+      "Horror",
+      "Survival",
+      "FPS"
+    ]
+  },
+  "3228590": {
+    "id": "3228590",
+    "name": "Deadzone: Rogue",
+    "discount": 50,
+    "original": "\u00a319.99",
+    "final": "\u00a39.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228590/e96bd8ad3067f931a3b8008c4453c58d0d2acd19/header.jpg?t=1784756793",
+    "url": "https://store.steampowered.com/app/3228590/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
