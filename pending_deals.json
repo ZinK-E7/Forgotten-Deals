@@ -876,10 +876,10 @@
   "2958130": {
     "id": "2958130",
     "name": "Jurassic World Evolution 3",
-    "discount": 40,
-    "original": "\u00a364.99",
-    "final": "\u00a338.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg?t=1790687062",
+    "discount": 50,
+    "original": "\u00a349.99",
+    "final": "\u00a324.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg?t=1796047505",
     "url": "https://store.steampowered.com/app/2958130/",
     "categories": [
       "Survival"
@@ -1599,6 +1599,144 @@
     "final": "\u00a39.99",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228590/e96bd8ad3067f931a3b8008c4453c58d0d2acd19/header.jpg?t=1784756793",
     "url": "https://store.steampowered.com/app/3228590/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "381210": {
+    "id": "381210",
+    "name": "Dead by Daylight",
+    "discount": 60,
+    "original": "\u00a317.19",
+    "final": "\u00a36.87",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605",
+    "url": "https://store.steampowered.com/app/381210/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "3764200": {
+    "id": "3764200",
+    "name": "Resident Evil Requiem",
+    "discount": 43,
+    "original": "\u00a359.99",
+    "final": "\u00a334.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+    "url": "https://store.steampowered.com/app/3764200/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "2050650": {
+    "id": "2050650",
+    "name": "Resident Evil 4",
+    "discount": 75,
+    "original": "\u00a334.99",
+    "final": "\u00a38.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+    "url": "https://store.steampowered.com/app/2050650/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "1430190": {
+    "id": "1430190",
+    "name": "Killing Floor 3",
+    "discount": 60,
+    "original": "\u00a334.99",
+    "final": "\u00a313.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/a3d5b0b99c0b8d9de05981eae96e16acf8a8cd48/header_alt_assets_3.jpg?t=1796318762",
+    "url": "https://store.steampowered.com/app/1430190/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "1643320": {
+    "id": "1643320",
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "discount": 40,
+    "original": "\u00a349.99",
+    "final": "\u00a329.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1793009305",
+    "url": "https://store.steampowered.com/app/1643320/",
+    "categories": [
+      "Survival",
+      "FPS"
+    ]
+  },
+  "1284190": {
+    "id": "1284190",
+    "name": "The Planet Crafter",
+    "discount": 50,
+    "original": "\u00a319.99",
+    "final": "\u00a39.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/header.jpg?t=1796212568",
+    "url": "https://store.steampowered.com/app/1284190/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "1196590": {
+    "id": "1196590",
+    "name": "Resident Evil Village",
+    "discount": 75,
+    "original": "\u00a334.99",
+    "final": "\u00a38.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
+    "url": "https://store.steampowered.com/app/1196590/",
+    "categories": [
+      "Survival",
+      "FPS"
+    ]
+  },
+  "698670": {
+    "id": "698670",
+    "name": "Scorn",
+    "discount": 90,
+    "original": "\u00a331.99",
+    "final": "\u00a33.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/header.jpg?t=1706178006",
+    "url": "https://store.steampowered.com/app/698670/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "418370": {
+    "id": "418370",
+    "name": "Resident Evil 7 Biohazard",
+    "discount": 60,
+    "original": "\u00a315.98",
+    "final": "\u00a36.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
+    "url": "https://store.steampowered.com/app/418370/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1944430": {
+    "id": "1944430",
+    "name": "Amnesia: The Bunker",
+    "discount": 80,
+    "original": "\u00a320.99",
+    "final": "\u00a34.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/header.jpg?t=1786607210",
+    "url": "https://store.steampowered.com/app/1944430/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "589290": {
+    "id": "589290",
+    "name": "Holdfast: Nations At War",
+    "discount": 50,
+    "original": "\u00a315.99",
+    "final": "\u00a37.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589290/674121abacbfcc7405a5da86c398b7923912590c/header.jpg?t=1789730298",
+    "url": "https://store.steampowered.com/app/589290/",
     "categories": [
       "FPS"
     ]
