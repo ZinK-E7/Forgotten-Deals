@@ -949,6 +949,31 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/47a052682bdfb48bca3419a8e2c5fd3a324e2434/header_alt_assets_10.jpg?t=1794926828",
     "url": "https://store.steampowered.com/app/1527950/",
     "categories": [
+      "Indie",
+      "Survival"
+    ]
+  },
+  "1129580": {
+    "id": "1129580",
+    "name": "Medieval Dynasty",
+    "discount": 50,
+    "original": "\u00a326.99",
+    "final": "\u00a313.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg?t=1796381903",
+    "url": "https://store.steampowered.com/app/1129580/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "3405340": {
+    "id": "3405340",
+    "name": "Megabonk",
+    "discount": 45,
+    "original": "\u00a38.50",
+    "final": "\u00a34.67",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1760445338",
+    "url": "https://store.steampowered.com/app/3405340/",
+    "categories": [
       "Indie"
     ]
   }
