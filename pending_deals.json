@@ -1690,7 +1690,8 @@
     "url": "https://store.steampowered.com/app/1196590/",
     "categories": [
       "Survival",
-      "FPS"
+      "FPS",
+      "Horror"
     ]
   },
   "698670": {
@@ -1702,7 +1703,9 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/header.jpg?t=1706178006",
     "url": "https://store.steampowered.com/app/698670/",
     "categories": [
-      "FPS"
+      "FPS",
+      "Horror",
+      "Indie"
     ]
   },
   "418370": {
@@ -1714,7 +1717,9 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
     "url": "https://store.steampowered.com/app/418370/",
     "categories": [
-      "FPS"
+      "FPS",
+      "Horror",
+      "Survival"
     ]
   },
   "1944430": {
@@ -1739,6 +1744,140 @@
     "url": "https://store.steampowered.com/app/589290/",
     "categories": [
       "FPS"
+    ]
+  },
+  "546560": {
+    "id": "546560",
+    "name": "Half-Life: Alyx",
+    "discount": 75,
+    "original": "\u00a348.49",
+    "final": "\u00a312.12",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+    "url": "https://store.steampowered.com/app/546560/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "870780": {
+    "id": "870780",
+    "name": "CONTROL Ultimate Edition",
+    "discount": 85,
+    "original": "\u00a332.99",
+    "final": "\u00a34.94",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+    "url": "https://store.steampowered.com/app/870780/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "883710": {
+    "id": "883710",
+    "name": "Resident Evil 2",
+    "discount": 80,
+    "original": "\u00a334.99",
+    "final": "\u00a36.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152",
+    "url": "https://store.steampowered.com/app/883710/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "1268750": {
+    "id": "1268750",
+    "name": "Starship Troopers: Extermination",
+    "discount": 67,
+    "original": "\u00a324.99",
+    "final": "\u00a38.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+    "url": "https://store.steampowered.com/app/1268750/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1657630": {
+    "id": "1657630",
+    "name": "Slime Rancher 2",
+    "discount": 45,
+    "original": "\u00a323.99",
+    "final": "\u00a313.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0ebd5982e69895132d4ffdf80a1a6048ab53d25/header.jpg?t=1790096620",
+    "url": "https://store.steampowered.com/app/1657630/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "493520": {
+    "id": "493520",
+    "name": "GTFO",
+    "discount": 75,
+    "original": "\u00a334.99",
+    "final": "\u00a38.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359",
+    "url": "https://store.steampowered.com/app/493520/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "617830": {
+    "id": "617830",
+    "name": "SUPERHOT VR",
+    "discount": 60,
+    "original": "\u00a319.99",
+    "final": "\u00a37.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/header.jpg?t=1789468028",
+    "url": "https://store.steampowered.com/app/617830/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "513710": {
+    "id": "513710",
+    "name": "SCUM",
+    "discount": 60,
+    "original": "\u00a339.99",
+    "final": "\u00a315.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/a33eb72f52841f591b296f78e46824d7aabb2c87/header.jpg?t=1794834746",
+    "url": "https://store.steampowered.com/app/513710/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "2073250": {
+    "id": "2073250",
+    "name": "Rift of the NecroDancer",
+    "discount": 80,
+    "original": "\u00a316.75",
+    "final": "\u00a33.35",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/d09b366fff4a4b41d018e7fddd5d1327325abcf1/header_alt_assets_15.jpg?t=1796343267",
+    "url": "https://store.steampowered.com/app/2073250/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "2201320": {
+    "id": "2201320",
+    "name": "Date Everything!",
+    "discount": 75,
+    "original": "\u00a334.99",
+    "final": "\u00a38.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ab3232570bb8f41f23d39545e6c34f54b0bd4fdf/header.jpg?t=1786456292",
+    "url": "https://store.steampowered.com/app/2201320/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "221260": {
+    "id": "221260",
+    "name": "Little Inferno",
+    "discount": 90,
+    "original": "\u00a312.79",
+    "final": "\u00a31.27",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/header.jpg?t=1668741117",
+    "url": "https://store.steampowered.com/app/221260/",
+    "categories": [
+      "Indie"
     ]
   }
 }
