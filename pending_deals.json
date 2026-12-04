@@ -1879,5 +1879,53 @@
     "categories": [
       "Indie"
     ]
+  },
+  "3920610": {
+    "id": "3920610",
+    "name": "FATAL FRAME II: Crimson Butterfly REMAKE",
+    "discount": 40,
+    "original": "\u00a344.99",
+    "final": "\u00a326.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/f0ca97688410ecb4effbde0b77431443a5172cf8/header.jpg?t=1782174544",
+    "url": "https://store.steampowered.com/app/3920610/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "952060": {
+    "id": "952060",
+    "name": "Resident Evil 3",
+    "discount": 80,
+    "original": "\u00a334.99",
+    "final": "\u00a36.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg?t=1790215956",
+    "url": "https://store.steampowered.com/app/952060/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "433340": {
+    "id": "433340",
+    "name": "Slime Rancher",
+    "discount": 80,
+    "original": "\u00a315.99",
+    "final": "\u00a33.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
+    "url": "https://store.steampowered.com/app/433340/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1527950": {
+    "id": "1527950",
+    "name": "Wartales",
+    "discount": 72,
+    "original": "\u00a329.99",
+    "final": "\u00a38.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/47a052682bdfb48bca3419a8e2c5fd3a324e2434/header_alt_assets_10.jpg?t=1794926828",
+    "url": "https://store.steampowered.com/app/1527950/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
