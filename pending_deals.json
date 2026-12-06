@@ -1113,5 +1113,29 @@
     "categories": [
       "Indie"
     ]
+  },
+  "4167640": {
+    "id": "4167640",
+    "name": "Horde of Distraction",
+    "discount": 40,
+    "original": "\u00a36.50",
+    "final": "\u00a33.90",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/bcfd4c3635ab52967490e84b87761f0229e5dc47/header.jpg?t=1796411132",
+    "url": "https://store.steampowered.com/app/4167640/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "1243830": {
+    "id": "1243830",
+    "name": "Overcooked! All You Can Eat",
+    "discount": 75,
+    "original": "\u00a329.99",
+    "final": "\u00a37.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190",
+    "url": "https://store.steampowered.com/app/1243830/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
