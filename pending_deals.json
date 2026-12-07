@@ -1186,5 +1186,17 @@
     "categories": [
       "FPS"
     ]
+  },
+  "704270": {
+    "id": "704270",
+    "name": "Generation Zero\u00ae",
+    "discount": 87,
+    "original": "\u00a321.49",
+    "final": "\u00a32.79",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/header.jpg?t=1790320635",
+    "url": "https://store.steampowered.com/app/704270/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
