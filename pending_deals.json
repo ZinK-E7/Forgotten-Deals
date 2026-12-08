@@ -1198,5 +1198,108 @@
     "categories": [
       "FPS"
     ]
+  },
+  "1449690": {
+    "id": "1449690",
+    "name": "The Walking Dead: The Telltale Definitive Series",
+    "discount": 90,
+    "original": "\u00a341.99",
+    "final": "\u00a34.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+    "url": "https://store.steampowered.com/app/1449690/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "251570": {
+    "id": "251570",
+    "name": "7 Days to Die",
+    "discount": 45,
+    "original": "\u00a337.99",
+    "final": "\u00a320.89",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+    "url": "https://store.steampowered.com/app/251570/",
+    "categories": [
+      "Horror",
+      "Survival",
+      "FPS"
+    ]
+  },
+  "292000": {
+    "id": "292000",
+    "name": "No More Room in Hell 2",
+    "discount": 40,
+    "original": "\u00a324.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/ba33a8aef67d6a1e3b17b0f1689731334c1ec541/header.jpg?t=1792676244",
+    "url": "https://store.steampowered.com/app/292000/",
+    "categories": [
+      "Horror",
+      "Survival",
+      "FPS",
+      "Indie"
+    ]
+  },
+  "108600": {
+    "id": "108600",
+    "name": "Project Zomboid",
+    "discount": 40,
+    "original": "\u00a322.49",
+    "final": "\u00a313.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+    "url": "https://store.steampowered.com/app/108600/",
+    "categories": [
+      "Survival",
+      "Indie"
+    ]
+  },
+  "1217060": {
+    "id": "1217060",
+    "name": "Gunfire Reborn",
+    "discount": 45,
+    "original": "\u00a315.49",
+    "final": "\u00a38.51",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/6173f0b3efe28aeef44fac0cc3fe4285c7d7c760/header.jpg?t=1796642467",
+    "url": "https://store.steampowered.com/app/1217060/",
+    "categories": [
+      "FPS",
+      "Indie"
+    ]
+  },
+  "866570": {
+    "id": "866570",
+    "name": "System Shock 2: 25th Anniversary Remaster",
+    "discount": 50,
+    "original": "\u00a323.99",
+    "final": "\u00a311.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/866570/header.jpg?t=1774275928",
+    "url": "https://store.steampowered.com/app/866570/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "367520": {
+    "id": "367520",
+    "name": "Hollow Knight",
+    "discount": 50,
+    "original": "\u00a312.79",
+    "final": "\u00a36.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+    "url": "https://store.steampowered.com/app/367520/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "1737870": {
+    "id": "1737870",
+    "name": "REKA",
+    "discount": 35,
+    "original": "\u00a315.99",
+    "final": "\u00a310.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/74d5f195c71586c281cd52731be8837aaccc5aa2/header.jpg?t=1796213606",
+    "url": "https://store.steampowered.com/app/1737870/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
