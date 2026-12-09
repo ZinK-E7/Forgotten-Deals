@@ -1402,5 +1402,105 @@
     "categories": [
       "Indie"
     ]
+  },
+  "534380": {
+    "id": "534380",
+    "name": "Dying Light 2 Stay Human: Reloaded Edition",
+    "discount": 90,
+    "original": "\u00a349.99",
+    "final": "\u00a34.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796660655",
+    "url": "https://store.steampowered.com/app/534380/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "3008130": {
+    "id": "3008130",
+    "name": "Dying Light: The Beast",
+    "discount": 55,
+    "original": "\u00a349.99",
+    "final": "\u00a322.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header.jpg?t=1794831213",
+    "url": "https://store.steampowered.com/app/3008130/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "1092790": {
+    "id": "1092790",
+    "name": "Inscryption",
+    "discount": 75,
+    "original": "\u00a316.79",
+    "final": "\u00a34.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
+    "url": "https://store.steampowered.com/app/1092790/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "3215050": {
+    "id": "3215050",
+    "name": "Surviving Mars: Relaunched",
+    "discount": 50,
+    "original": "\u00a334.99",
+    "final": "\u00a317.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215050/8610027f06cd7737740792c8e81957829d6e202e/header_alt_assets_1.jpg?t=1796806865",
+    "url": "https://store.steampowered.com/app/3215050/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "275850": {
+    "id": "275850",
+    "name": "No Man's Sky",
+    "discount": 60,
+    "original": "\u00a349.99",
+    "final": "\u00a319.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+    "url": "https://store.steampowered.com/app/275850/",
+    "categories": [
+      "Survival",
+      "FPS",
+      "Indie"
+    ]
+  },
+  "536270": {
+    "id": "536270",
+    "name": "Ancestors: The Humankind Odyssey",
+    "discount": 50,
+    "original": "\u00a332.99",
+    "final": "\u00a316.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg?t=1796772814",
+    "url": "https://store.steampowered.com/app/536270/",
+    "categories": [
+      "Survival",
+      "Indie"
+    ]
+  },
+  "239140": {
+    "id": "239140",
+    "name": "Dying Light",
+    "discount": 90,
+    "original": "\u00a319.99",
+    "final": "\u00a31.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304",
+    "url": "https://store.steampowered.com/app/239140/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1164940": {
+    "id": "1164940",
+    "name": "Trepang2",
+    "discount": 80,
+    "original": "\u00a324.99",
+    "final": "\u00a34.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164940/19ec5c150f703c8f4bb90490ab6fcc687a11d545/header.jpg?t=1796058903",
+    "url": "https://store.steampowered.com/app/1164940/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
