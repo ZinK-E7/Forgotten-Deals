@@ -1528,5 +1528,144 @@
     "categories": [
       "FPS"
     ]
+  },
+  "7670": {
+    "id": "7670",
+    "name": "BioShock\u2122 (2007)",
+    "discount": 80,
+    "original": "\u00a313.99",
+    "final": "\u00a32.80",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728",
+    "url": "https://store.steampowered.com/app/7670/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "1282100": {
+    "id": "1282100",
+    "name": "REMNANT II\u00ae",
+    "discount": 90,
+    "original": "\u00a341.99",
+    "final": "\u00a34.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+    "url": "https://store.steampowered.com/app/1282100/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "8850": {
+    "id": "8850",
+    "name": "BioShock\u00ae 2",
+    "discount": 90,
+    "original": "\u00a313.99",
+    "final": "\u00a31.40",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1796926904",
+    "url": "https://store.steampowered.com/app/8850/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "3241660": {
+    "id": "3241660",
+    "name": "R.E.P.O.",
+    "discount": 35,
+    "original": "\u00a37.99",
+    "final": "\u00a35.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+    "url": "https://store.steampowered.com/app/3241660/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "252490": {
+    "id": "252490",
+    "name": "Rust",
+    "discount": 50,
+    "original": "\u00a334.99",
+    "final": "\u00a317.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "url": "https://store.steampowered.com/app/252490/",
+    "categories": [
+      "Survival",
+      "FPS",
+      "Indie"
+    ]
+  },
+  "361420": {
+    "id": "361420",
+    "name": "ASTRONEER",
+    "discount": 90,
+    "original": "\u00a324.99",
+    "final": "\u00a32.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+    "url": "https://store.steampowered.com/app/361420/",
+    "categories": [
+      "Survival",
+      "Indie"
+    ]
+  },
+  "2221490": {
+    "id": "2221490",
+    "name": "Tom Clancy\u2019s The Division\u00ae 2",
+    "discount": 75,
+    "original": "\u00a324.99",
+    "final": "\u00a36.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/435c1429d764a6a05a0dd3564f3d23c469656338/header_alt_assets_14.jpg?t=1796292334",
+    "url": "https://store.steampowered.com/app/2221490/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "8870": {
+    "id": "8870",
+    "name": "BioShock Infinite: Legacy Edition",
+    "discount": 65,
+    "original": "\u00a313.99",
+    "final": "\u00a34.90",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/86c754c2289fec5c955df422bf67df7cbb40a398/header_alt_assets_0.jpg?t=1796959413",
+    "url": "https://store.steampowered.com/app/8870/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "4001890": {
+    "id": "4001890",
+    "name": "How to Fish",
+    "discount": 38,
+    "original": "\u00a36.39",
+    "final": "\u00a33.96",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
+    "url": "https://store.steampowered.com/app/4001890/",
+    "categories": [
+      "FPS",
+      "Indie"
+    ]
+  },
+  "5458740": {
+    "id": "5458740",
+    "name": "DataCenter Tycoon",
+    "discount": 40,
+    "original": "\u00a38.99",
+    "final": "\u00a35.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796921985",
+    "url": "https://store.steampowered.com/app/5458740/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "3949040": {
+    "id": "3949040",
+    "name": "RV There Yet?",
+    "discount": 40,
+    "original": "\u00a36.69",
+    "final": "\u00a34.01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/cae24b4ed7f4531be51f0d63f785b7d253f92dc3/header.jpg?t=1789134289",
+    "url": "https://store.steampowered.com/app/3949040/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
