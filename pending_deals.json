@@ -1,236 +1,4 @@
 {
-  "837470": {
-    "id": "837470",
-    "name": "Untitled Goose Game",
-    "discount": 60,
-    "original": "\u00a315.99",
-    "final": "\u00a36.39",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
-    "url": "https://store.steampowered.com/app/837470/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "2366980": {
-    "id": "2366980",
-    "name": "Thank Goodness You're Here!",
-    "discount": 50,
-    "original": "\u00a315.99",
-    "final": "\u00a37.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366980/header.jpg?t=1733154706",
-    "url": "https://store.steampowered.com/app/2366980/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "945360": {
-    "id": "945360",
-    "name": "Among Us",
-    "discount": 40,
-    "original": "\u00a33.99",
-    "final": "\u00a32.39",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg?t=1793821899",
-    "url": "https://store.steampowered.com/app/945360/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "4094660": {
-    "id": "4094660",
-    "name": "Rivage",
-    "discount": 35,
-    "original": "\u00a320.99",
-    "final": "\u00a313.64",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4094660/25ca531e261b1217387bbf4a039623002f233287/header.jpg?t=1794490853",
-    "url": "https://store.steampowered.com/app/4094660/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "1432850": {
-    "id": "1432850",
-    "name": "Farewell North",
-    "discount": 65,
-    "original": "\u00a319.99",
-    "final": "\u00a36.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432850/header.jpg?t=1790748143",
-    "url": "https://store.steampowered.com/app/1432850/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "753640": {
-    "id": "753640",
-    "name": "Outer Wilds",
-    "discount": 50,
-    "original": "\u00a319.99",
-    "final": "\u00a39.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
-    "url": "https://store.steampowered.com/app/753640/",
-    "categories": [
-      "Horror",
-      "Indie"
-    ]
-  },
-  "1332010": {
-    "id": "1332010",
-    "name": "Stray",
-    "discount": 50,
-    "original": "\u00a323.99",
-    "final": "\u00a311.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
-    "url": "https://store.steampowered.com/app/1332010/",
-    "categories": [
-      "Horror",
-      "Indie"
-    ]
-  },
-  "2764460": {
-    "id": "2764460",
-    "name": "Sandustry",
-    "discount": 50,
-    "original": "\u00a317.99",
-    "final": "\u00a38.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/985a3a20945ec9c8e3e898e16cdaffe99d00e884/header.jpg?t=1795189795",
-    "url": "https://store.steampowered.com/app/2764460/",
-    "categories": [
-      "Survival",
-      "Indie"
-    ]
-  },
-  "1121640": {
-    "id": "1121640",
-    "name": "The Wandering Village",
-    "discount": 50,
-    "original": "\u00a324.99",
-    "final": "\u00a312.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121640/1fb7e9ed41e98c6b289f9abdd9686cc7f38b1b3e/header.jpg?t=1792413930",
-    "url": "https://store.steampowered.com/app/1121640/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "2426530": {
-    "id": "2426530",
-    "name": "Nova Roma",
-    "discount": 35,
-    "original": "\u00a324.99",
-    "final": "\u00a316.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426530/36e34f983f1703213b5d84f74f03491f3d2cb54c/header.jpg?t=1795190288",
-    "url": "https://store.steampowered.com/app/2426530/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "1857090": {
-    "id": "1857090",
-    "name": "Norland",
-    "discount": 50,
-    "original": "\u00a324.99",
-    "final": "\u00a312.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857090/header.jpg?t=1795189363",
-    "url": "https://store.steampowered.com/app/1857090/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "285900": {
-    "id": "285900",
-    "name": "Gang Beasts",
-    "discount": 60,
-    "original": "\u00a315.99",
-    "final": "\u00a36.39",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/header.jpg?t=1780410654",
-    "url": "https://store.steampowered.com/app/285900/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "3884520": {
-    "id": "3884520",
-    "name": "Blood: Refreshed Supply\u2122",
-    "discount": 50,
-    "original": "\u00a324.99",
-    "final": "\u00a312.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3884520/7940af12d851eff6449264daf5bf084813841242/header.jpg?t=1785346280",
-    "url": "https://store.steampowered.com/app/3884520/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "632360": {
-    "id": "632360",
-    "name": "Risk of Rain 2",
-    "discount": 67,
-    "original": "\u00a319.99",
-    "final": "\u00a36.59",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
-    "url": "https://store.steampowered.com/app/632360/",
-    "categories": [
-      "Survival",
-      "Indie"
-    ]
-  },
-  "440900": {
-    "id": "440900",
-    "name": "Conan Exiles Enhanced",
-    "discount": 50,
-    "original": "\u00a333.99",
-    "final": "\u00a316.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/bae6def963ca0dbf5ee4b7768f3fcc0e99458380/header_alt_assets_10.jpg?t=1794495825",
-    "url": "https://store.steampowered.com/app/440900/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "1363080": {
-    "id": "1363080",
-    "name": "Manor Lords",
-    "discount": 35,
-    "original": "\u00a334.99",
-    "final": "\u00a322.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg?t=1795190328",
-    "url": "https://store.steampowered.com/app/1363080/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "371660": {
-    "id": "371660",
-    "name": "Far Cry\u00ae Primal",
-    "discount": 75,
-    "original": "\u00a324.99",
-    "final": "\u00a36.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/371660/header.jpg?t=1772640435",
-    "url": "https://store.steampowered.com/app/371660/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "233860": {
-    "id": "233860",
-    "name": "Kenshi",
-    "discount": 60,
-    "original": "\u00a322.99",
-    "final": "\u00a39.19",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233860/fa72ac8a032fd876780cd5b554e4c03b4976ef74/header.jpg?t=1779293333",
-    "url": "https://store.steampowered.com/app/233860/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "504230": {
-    "id": "504230",
-    "name": "Celeste",
-    "discount": 75,
-    "original": "\u00a315.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525",
-    "url": "https://store.steampowered.com/app/504230/",
-    "categories": [
-      "Indie"
-    ]
-  },
   "2958130": {
     "id": "2958130",
     "name": "Jurassic World Evolution 3",
@@ -241,18 +9,6 @@
     "url": "https://store.steampowered.com/app/2958130/",
     "categories": [
       "Survival"
-    ]
-  },
-  "1488200": {
-    "id": "1488200",
-    "name": "Symphony of War: The Nephilim Saga",
-    "discount": 65,
-    "original": "\u00a315.49",
-    "final": "\u00a35.42",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/59ac2b8fecd926262a0599e1f1d5bd497055b1a9/header_alt_assets_7.jpg?t=1795529438",
-    "url": "https://store.steampowered.com/app/1488200/",
-    "categories": [
-      "Indie"
     ]
   },
   "1562430": {
@@ -266,228 +22,6 @@
     "categories": [
       "Indie",
       "Horror"
-    ]
-  },
-  "965580": {
-    "id": "965580",
-    "name": "Root",
-    "discount": 50,
-    "original": "\u00a311.39",
-    "final": "\u00a35.69",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965580/header.jpg?t=1767902987",
-    "url": "https://store.steampowered.com/app/965580/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "2005010": {
-    "id": "2005010",
-    "name": "Warhammer 40,000: Boltgun",
-    "discount": 70,
-    "original": "\u00a318.99",
-    "final": "\u00a35.69",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005010/21b86cc61625dfe9c66e964ee48040f91f72e081/header.jpg?t=1791993717",
-    "url": "https://store.steampowered.com/app/2005010/",
-    "categories": [
-      "Indie",
-      "FPS"
-    ]
-  },
-  "2947440": {
-    "id": "2947440",
-    "name": "SILENT HILL f",
-    "discount": 72,
-    "original": "\u00a354.98",
-    "final": "\u00a315.39",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-    "url": "https://store.steampowered.com/app/2947440/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "690830": {
-    "id": "690830",
-    "name": "Foundation",
-    "discount": 40,
-    "original": "\u00a329.50",
-    "final": "\u00a317.70",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/4152bb28bd28777a1671fc267f2ce40a05c7e511/header_alt_assets_7.jpg?t=1795024869",
-    "url": "https://store.steampowered.com/app/690830/",
-    "categories": [
-      "Survival",
-      "Indie"
-    ]
-  },
-  "2124490": {
-    "id": "2124490",
-    "name": "SILENT HILL 2",
-    "discount": 72,
-    "original": "\u00a359.99",
-    "final": "\u00a316.79",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
-    "url": "https://store.steampowered.com/app/2124490/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "2417610": {
-    "id": "2417610",
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER",
-    "discount": 40,
-    "original": "\u00a344.98",
-    "final": "\u00a326.98",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417610/05c97cbcd0cfc27c8ed6c7fc6d81e0995aa2a7d4/header.jpg?t=1762249119",
-    "url": "https://store.steampowered.com/app/2417610/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "393380": {
-    "id": "393380",
-    "name": "Squad",
-    "discount": 60,
-    "original": "\u00a336.99",
-    "final": "\u00a314.79",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/0b19b50aabea356bd8f534fbe7d6db9bd227810a/header.jpg?t=1792423549",
-    "url": "https://store.steampowered.com/app/393380/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "686810": {
-    "id": "686810",
-    "name": "Hell Let Loose",
-    "discount": 80,
-    "original": "\u00a359.99",
-    "final": "\u00a311.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/7655099ca004b09198b83713ad0d8215b98f7d5f/header_alt_assets_6.jpg?t=1790181050",
-    "url": "https://store.steampowered.com/app/686810/",
-    "categories": [
-      "Indie",
-      "FPS"
-    ]
-  },
-  "1361210": {
-    "id": "1361210",
-    "name": "Warhammer 40,000: Darktide",
-    "discount": 75,
-    "original": "\u00a332.99",
-    "final": "\u00a38.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/92ac039f738f764d5e4b73d313129433f2016411/header_alt_assets_21.jpg?t=1795527711",
-    "url": "https://store.steampowered.com/app/1361210/",
-    "categories": [
-      "Horror",
-      "FPS"
-    ]
-  },
-  "2399420": {
-    "id": "2399420",
-    "name": "Le Mans Ultimate",
-    "discount": 45,
-    "original": "\u00a332.99",
-    "final": "\u00a318.14",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/f510badbf573eecdf529ae735a49331f4b9919be/header.jpg?t=1795599588",
-    "url": "https://store.steampowered.com/app/2399420/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "1172710": {
-    "id": "1172710",
-    "name": "Dune: Awakening",
-    "discount": 50,
-    "original": "\u00a341.99",
-    "final": "\u00a320.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/da994ea756677c3d1d9a77accb8596a8661f4cad/header.jpg?t=1795717323",
-    "url": "https://store.steampowered.com/app/1172710/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "218620": {
-    "id": "218620",
-    "name": "PAYDAY 2",
-    "discount": 50,
-    "original": "\u00a37.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1795005310",
-    "url": "https://store.steampowered.com/app/218620/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "1113120": {
-    "id": "1113120",
-    "name": "IXION",
-    "discount": 72,
-    "original": "\u00a329.50",
-    "final": "\u00a38.26",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113120/header.jpg?t=1733140180",
-    "url": "https://store.steampowered.com/app/1113120/",
-    "categories": [
-      "Survival",
-      "Indie"
-    ]
-  },
-  "1091500": {
-    "id": "1091500",
-    "name": "Cyberpunk 2077",
-    "discount": 70,
-    "original": "\u00a349.99",
-    "final": "\u00a314.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
-    "url": "https://store.steampowered.com/app/1091500/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "1621690": {
-    "id": "1621690",
-    "name": "Core Keeper",
-    "discount": 40,
-    "original": "\u00a315.99",
-    "final": "\u00a39.59",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg?t=1791454740",
-    "url": "https://store.steampowered.com/app/1621690/",
-    "categories": [
-      "Indie",
-      "Survival"
-    ]
-  },
-  "2495100": {
-    "id": "2495100",
-    "name": "Hello Kitty Island Adventure",
-    "discount": 50,
-    "original": "\u00a335.99",
-    "final": "\u00a317.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2495100/33b3efa148506359eb8d6e973f59a38cb95cc794/header.jpg?t=1794953619",
-    "url": "https://store.steampowered.com/app/2495100/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "632470": {
-    "id": "632470",
-    "name": "Disco Elysium - The Final Cut",
-    "discount": 75,
-    "original": "\u00a331.99",
-    "final": "\u00a37.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
-    "url": "https://store.steampowered.com/app/632470/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "107410": {
-    "id": "107410",
-    "name": "Arma 3",
-    "discount": 75,
-    "original": "\u00a324.99",
-    "final": "\u00a36.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/header.jpg?t=1786458620",
-    "url": "https://store.steampowered.com/app/107410/",
-    "categories": [
-      "FPS"
     ]
   },
   "1931770": {
@@ -512,56 +46,6 @@
     "url": "https://store.steampowered.com/app/5228920/",
     "categories": [
       "Indie"
-    ]
-  },
-  "2308690": {
-    "id": "2308690",
-    "name": "Ground of Aces \u2013 The World War II Airbase Builder",
-    "discount": 35,
-    "original": "\u00a324.99",
-    "final": "\u00a316.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308690/c289011cd5a24a4856de715d8452aafef91c2f15/header.jpg?t=1793962947",
-    "url": "https://store.steampowered.com/app/2308690/",
-    "categories": [
-      "Survival"
-    ]
-  },
-  "3509380": {
-    "id": "3509380",
-    "name": "GrimKeep",
-    "discount": 35,
-    "original": "\u00a313.75",
-    "final": "\u00a38.93",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/279078e15a06e12b0065475534db7e94b0d2528c/header.jpg?t=1796051909",
-    "url": "https://store.steampowered.com/app/3509380/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "848450": {
-    "id": "848450",
-    "name": "Subnautica: Below Zero",
-    "discount": 67,
-    "original": "\u00a325.99",
-    "final": "\u00a38.57",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg?t=1777456254",
-    "url": "https://store.steampowered.com/app/848450/",
-    "categories": [
-      "Survival",
-      "Horror",
-      "Indie"
-    ]
-  },
-  "1857080": {
-    "id": "1857080",
-    "name": "The Last Starship",
-    "discount": 50,
-    "original": "\u00a315.99",
-    "final": "\u00a37.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857080/header.jpg?t=1794568417",
-    "url": "https://store.steampowered.com/app/1857080/",
-    "categories": [
-      "Survival"
     ]
   },
   "2217000": {
@@ -676,18 +160,6 @@
       "Indie"
     ]
   },
-  "463530": {
-    "id": "463530",
-    "name": "Empires of the Undergrowth",
-    "discount": 75,
-    "original": "\u00a324.99",
-    "final": "\u00a36.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463530/header.jpg?t=1795530008",
-    "url": "https://store.steampowered.com/app/463530/",
-    "categories": [
-      "Survival"
-    ]
-  },
   "2914150": {
     "id": "2914150",
     "name": "Yunyun Syndrome!? Rhythm Psychosis",
@@ -698,32 +170,6 @@
     "url": "https://store.steampowered.com/app/2914150/",
     "categories": [
       "Indie"
-    ]
-  },
-  "221100": {
-    "id": "221100",
-    "name": "DayZ",
-    "discount": 55,
-    "original": "\u00a339.99",
-    "final": "\u00a317.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
-    "url": "https://store.steampowered.com/app/221100/",
-    "categories": [
-      "Horror",
-      "Survival",
-      "FPS"
-    ]
-  },
-  "3228590": {
-    "id": "3228590",
-    "name": "Deadzone: Rogue",
-    "discount": 50,
-    "original": "\u00a319.99",
-    "final": "\u00a39.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228590/e96bd8ad3067f931a3b8008c4453c58d0d2acd19/header.jpg?t=1784756793",
-    "url": "https://store.steampowered.com/app/3228590/",
-    "categories": [
-      "FPS"
     ]
   },
   "381210": {
@@ -750,19 +196,6 @@
     "categories": [
       "Horror",
       "FPS"
-    ]
-  },
-  "2050650": {
-    "id": "2050650",
-    "name": "Resident Evil 4",
-    "discount": 75,
-    "original": "\u00a334.99",
-    "final": "\u00a38.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
-    "url": "https://store.steampowered.com/app/2050650/",
-    "categories": [
-      "Horror",
-      "Survival"
     ]
   },
   "1430190": {
@@ -803,20 +236,6 @@
       "Survival"
     ]
   },
-  "1196590": {
-    "id": "1196590",
-    "name": "Resident Evil Village",
-    "discount": 75,
-    "original": "\u00a334.99",
-    "final": "\u00a38.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
-    "url": "https://store.steampowered.com/app/1196590/",
-    "categories": [
-      "Survival",
-      "FPS",
-      "Horror"
-    ]
-  },
   "418370": {
     "id": "418370",
     "name": "Resident Evil 7 Biohazard",
@@ -843,31 +262,6 @@
       "FPS"
     ]
   },
-  "546560": {
-    "id": "546560",
-    "name": "Half-Life: Alyx",
-    "discount": 75,
-    "original": "\u00a348.49",
-    "final": "\u00a312.12",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
-    "url": "https://store.steampowered.com/app/546560/",
-    "categories": [
-      "Horror",
-      "FPS"
-    ]
-  },
-  "1268750": {
-    "id": "1268750",
-    "name": "Starship Troopers: Extermination",
-    "discount": 67,
-    "original": "\u00a324.99",
-    "final": "\u00a38.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
-    "url": "https://store.steampowered.com/app/1268750/",
-    "categories": [
-      "FPS"
-    ]
-  },
   "1657630": {
     "id": "1657630",
     "name": "Slime Rancher 2",
@@ -876,30 +270,6 @@
     "final": "\u00a313.19",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0ebd5982e69895132d4ffdf80a1a6048ab53d25/header.jpg?t=1790096620",
     "url": "https://store.steampowered.com/app/1657630/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "493520": {
-    "id": "493520",
-    "name": "GTFO",
-    "discount": 75,
-    "original": "\u00a334.99",
-    "final": "\u00a38.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359",
-    "url": "https://store.steampowered.com/app/493520/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "617830": {
-    "id": "617830",
-    "name": "SUPERHOT VR",
-    "discount": 60,
-    "original": "\u00a319.99",
-    "final": "\u00a37.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/header.jpg?t=1789468028",
-    "url": "https://store.steampowered.com/app/617830/",
     "categories": [
       "FPS"
     ]
@@ -914,18 +284,6 @@
     "url": "https://store.steampowered.com/app/513710/",
     "categories": [
       "FPS"
-    ]
-  },
-  "2201320": {
-    "id": "2201320",
-    "name": "Date Everything!",
-    "discount": 75,
-    "original": "\u00a334.99",
-    "final": "\u00a38.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ab3232570bb8f41f23d39545e6c34f54b0bd4fdf/header.jpg?t=1786456292",
-    "url": "https://store.steampowered.com/app/2201320/",
-    "categories": [
-      "Indie"
     ]
   },
   "3920610": {
@@ -1003,18 +361,6 @@
       "Horror"
     ]
   },
-  "843390": {
-    "id": "843390",
-    "name": "Vertigo 2",
-    "discount": 50,
-    "original": "\u00a324.99",
-    "final": "\u00a312.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843390/header.jpg?t=1732293919",
-    "url": "https://store.steampowered.com/app/843390/",
-    "categories": [
-      "FPS"
-    ]
-  },
   "2162800": {
     "id": "2162800",
     "name": "shapez 2 - Factory",
@@ -1023,18 +369,6 @@
     "final": "\u00a312.49",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/680ac087db67c922e0340548103235a7529ec5df/header.jpg?t=1788787557",
     "url": "https://store.steampowered.com/app/2162800/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "646570": {
-    "id": "646570",
-    "name": "Slay the Spire",
-    "discount": 75,
-    "original": "\u00a319.99",
-    "final": "\u00a34.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376",
-    "url": "https://store.steampowered.com/app/646570/",
     "categories": [
       "Indie"
     ]
@@ -1049,20 +383,6 @@
     "url": "https://store.steampowered.com/app/1481170/",
     "categories": [
       "Horror"
-    ]
-  },
-  "305620": {
-    "id": "305620",
-    "name": "The Long Dark",
-    "discount": 75,
-    "original": "\u00a315.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/6c82ea1073946b0e83974a0ae6bd9d29d93911f9/header.jpg?t=1792088805",
-    "url": "https://store.steampowered.com/app/305620/",
-    "categories": [
-      "Horror",
-      "Survival",
-      "Indie"
     ]
   },
   "1466060": {
@@ -1126,31 +446,6 @@
       "Indie"
     ]
   },
-  "1243830": {
-    "id": "1243830",
-    "name": "Overcooked! All You Can Eat",
-    "discount": 75,
-    "original": "\u00a329.99",
-    "final": "\u00a37.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190",
-    "url": "https://store.steampowered.com/app/1243830/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "774361": {
-    "id": "774361",
-    "name": "Blasphemous",
-    "discount": 90,
-    "original": "\u00a319.99",
-    "final": "\u00a31.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368",
-    "url": "https://store.steampowered.com/app/774361/",
-    "categories": [
-      "Indie",
-      "Horror"
-    ]
-  },
   "1574820": {
     "id": "1574820",
     "name": "Until Then",
@@ -1173,42 +468,6 @@
     "url": "https://store.steampowered.com/app/2835570/",
     "categories": [
       "FPS"
-    ]
-  },
-  "1681430": {
-    "id": "1681430",
-    "name": "RoboCop: Rogue City",
-    "discount": 90,
-    "original": "\u00a334.99",
-    "final": "\u00a33.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg?t=1778174302",
-    "url": "https://store.steampowered.com/app/1681430/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "704270": {
-    "id": "704270",
-    "name": "Generation Zero\u00ae",
-    "discount": 87,
-    "original": "\u00a321.49",
-    "final": "\u00a32.79",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/header.jpg?t=1790320635",
-    "url": "https://store.steampowered.com/app/704270/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "1449690": {
-    "id": "1449690",
-    "name": "The Walking Dead: The Telltale Definitive Series",
-    "discount": 90,
-    "original": "\u00a341.99",
-    "final": "\u00a34.19",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
-    "url": "https://store.steampowered.com/app/1449690/",
-    "categories": [
-      "Horror"
     ]
   },
   "251570": {
@@ -1365,20 +624,6 @@
       "Indie"
     ]
   },
-  "320240": {
-    "id": "320240",
-    "name": "We Happy Few",
-    "discount": 75,
-    "original": "\u00a344.99",
-    "final": "\u00a311.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg?t=1791208909",
-    "url": "https://store.steampowered.com/app/320240/",
-    "categories": [
-      "Horror",
-      "Survival",
-      "Indie"
-    ]
-  },
   "2399830": {
     "id": "2399830",
     "name": "ARK: Survival Ascended",
@@ -1388,31 +633,6 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
     "url": "https://store.steampowered.com/app/2399830/",
     "categories": [
-      "Survival"
-    ]
-  },
-  "1229240": {
-    "id": "1229240",
-    "name": "Chained Echoes",
-    "discount": 80,
-    "original": "\u00a324.99",
-    "final": "\u00a34.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg?t=1796652333",
-    "url": "https://store.steampowered.com/app/1229240/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "534380": {
-    "id": "534380",
-    "name": "Dying Light 2 Stay Human: Reloaded Edition",
-    "discount": 90,
-    "original": "\u00a349.99",
-    "final": "\u00a34.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796660655",
-    "url": "https://store.steampowered.com/app/534380/",
-    "categories": [
-      "Horror",
       "Survival"
     ]
   },
@@ -1479,32 +699,6 @@
       "Indie"
     ]
   },
-  "239140": {
-    "id": "239140",
-    "name": "Dying Light",
-    "discount": 90,
-    "original": "\u00a319.99",
-    "final": "\u00a31.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304",
-    "url": "https://store.steampowered.com/app/239140/",
-    "categories": [
-      "FPS",
-      "Horror",
-      "Survival"
-    ]
-  },
-  "1164940": {
-    "id": "1164940",
-    "name": "Trepang2",
-    "discount": 80,
-    "original": "\u00a324.99",
-    "final": "\u00a34.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164940/19ec5c150f703c8f4bb90490ab6fcc687a11d545/header.jpg?t=1796058903",
-    "url": "https://store.steampowered.com/app/1164940/",
-    "categories": [
-      "FPS"
-    ]
-  },
   "1989270": {
     "id": "1989270",
     "name": "Slay the Princess \u2014 The Pristine Cut",
@@ -1526,44 +720,6 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272250/header.jpg?t=1789131266",
     "url": "https://store.steampowered.com/app/2272250/",
     "categories": [
-      "FPS"
-    ]
-  },
-  "7670": {
-    "id": "7670",
-    "name": "BioShock\u2122 (2007)",
-    "discount": 80,
-    "original": "\u00a313.99",
-    "final": "\u00a32.80",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728",
-    "url": "https://store.steampowered.com/app/7670/",
-    "categories": [
-      "Horror",
-      "FPS"
-    ]
-  },
-  "1282100": {
-    "id": "1282100",
-    "name": "REMNANT II\u00ae",
-    "discount": 90,
-    "original": "\u00a341.99",
-    "final": "\u00a34.19",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
-    "url": "https://store.steampowered.com/app/1282100/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "8850": {
-    "id": "8850",
-    "name": "BioShock\u00ae 2",
-    "discount": 90,
-    "original": "\u00a313.99",
-    "final": "\u00a31.40",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1796926904",
-    "url": "https://store.steampowered.com/app/8850/",
-    "categories": [
-      "Horror",
       "FPS"
     ]
   },
@@ -1591,19 +747,6 @@
     "categories": [
       "Survival",
       "FPS",
-      "Indie"
-    ]
-  },
-  "361420": {
-    "id": "361420",
-    "name": "ASTRONEER",
-    "discount": 90,
-    "original": "\u00a324.99",
-    "final": "\u00a32.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-    "url": "https://store.steampowered.com/app/361420/",
-    "categories": [
-      "Survival",
       "Indie"
     ]
   },
