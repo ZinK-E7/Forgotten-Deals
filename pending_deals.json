@@ -847,5 +847,89 @@
     "categories": [
       "FPS"
     ]
+  },
+  "1149460": {
+    "id": "1149460",
+    "name": "ICARUS",
+    "discount": 90,
+    "original": "\u00a331.99",
+    "final": "\u00a33.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+    "url": "https://store.steampowered.com/app/1149460/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "1601580": {
+    "id": "1601580",
+    "name": "Frostpunk 2",
+    "discount": 55,
+    "original": "\u00a337.99",
+    "final": "\u00a317.09",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/4af7adceec264de3ad884dd352400631d45bb101/header_alt_assets_8.jpg?t=1797276661",
+    "url": "https://store.steampowered.com/app/1601580/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "3808690": {
+    "id": "3808690",
+    "name": "Pathogenic",
+    "discount": 35,
+    "original": "\u00a39.99",
+    "final": "\u00a36.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/55509545c6dcd4ef2dad86427c64200a9f8fc938/header_alt_assets_2.jpg?t=1797267879",
+    "url": "https://store.steampowered.com/app/3808690/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "1601570": {
+    "id": "1601570",
+    "name": "The Alters",
+    "discount": 55,
+    "original": "\u00a329.50",
+    "final": "\u00a313.27",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1796730721",
+    "url": "https://store.steampowered.com/app/1601570/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "704850": {
+    "id": "704850",
+    "name": "Thief Simulator",
+    "discount": 91,
+    "original": "\u00a316.75",
+    "final": "\u00a31.50",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704850/header.jpg?t=1797326445",
+    "url": "https://store.steampowered.com/app/704850/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1190000": {
+    "id": "1190000",
+    "name": "Car Mechanic Simulator 2021",
+    "discount": 90,
+    "original": "\u00a320.99",
+    "final": "\u00a32.09",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/header.jpg?t=1797264385",
+    "url": "https://store.steampowered.com/app/1190000/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "3710840": {
+    "id": "3710840",
+    "name": "House Flipper Remastered Collection",
+    "discount": 35,
+    "original": "\u00a341.99",
+    "final": "\u00a327.29",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/7ac08c1fea320a93dfb9c834e89cc35a11975466/header.jpg?t=1797244164",
+    "url": "https://store.steampowered.com/app/3710840/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
