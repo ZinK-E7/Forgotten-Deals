@@ -388,10 +388,10 @@
   "1466060": {
     "id": "1466060",
     "name": "Tainted Grail: The Fall of Avalon",
-    "discount": 50,
+    "discount": 60,
     "original": "\u00a337.99",
-    "final": "\u00a318.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/5660590ed7a97a0e2dddf20fd7a83379e23b7231/header.jpg?t=1793295003",
+    "final": "\u00a315.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/5660590ed7a97a0e2dddf20fd7a83379e23b7231/header.jpg?t=1797354310",
     "url": "https://store.steampowered.com/app/1466060/",
     "categories": [
       "FPS"
@@ -940,6 +940,278 @@
     "final": "\u00a33.40",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1785326211",
     "url": "https://store.steampowered.com/app/420530/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "1144200": {
+    "id": "1144200",
+    "name": "Ready or Not",
+    "discount": 60,
+    "original": "\u00a344.99",
+    "final": "\u00a317.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+    "url": "https://store.steampowered.com/app/1144200/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "1361210": {
+    "id": "1361210",
+    "name": "Warhammer 40,000: Darktide",
+    "discount": 75,
+    "original": "\u00a332.99",
+    "final": "\u00a38.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
+    "url": "https://store.steampowered.com/app/1361210/",
+    "categories": [
+      "Horror",
+      "FPS"
+    ]
+  },
+  "250900": {
+    "id": "250900",
+    "name": "The Binding of Isaac: Rebirth",
+    "discount": 67,
+    "original": "\u00a310.99",
+    "final": "\u00a33.62",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
+    "url": "https://store.steampowered.com/app/250900/",
+    "categories": [
+      "Horror",
+      "Indie"
+    ]
+  },
+  "1326470": {
+    "id": "1326470",
+    "name": "Sons Of The Forest",
+    "discount": 73,
+    "original": "\u00a324.99",
+    "final": "\u00a36.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "url": "https://store.steampowered.com/app/1326470/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "2947440": {
+    "id": "2947440",
+    "name": "SILENT HILL f",
+    "discount": 72,
+    "original": "\u00a354.98",
+    "final": "\u00a315.39",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+    "url": "https://store.steampowered.com/app/2947440/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "1888930": {
+    "id": "1888930",
+    "name": "The Last of Us\u2122 Part I",
+    "discount": 50,
+    "original": "\u00a349.99",
+    "final": "\u00a324.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+    "url": "https://store.steampowered.com/app/1888930/",
+    "categories": [
+      "Horror",
+      "Survival"
+    ]
+  },
+  "2124490": {
+    "id": "2124490",
+    "name": "SILENT HILL 2",
+    "discount": 72,
+    "original": "\u00a359.99",
+    "final": "\u00a316.79",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
+    "url": "https://store.steampowered.com/app/2124490/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "221100": {
+    "id": "221100",
+    "name": "DayZ",
+    "discount": 55,
+    "original": "\u00a339.99",
+    "final": "\u00a317.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+    "url": "https://store.steampowered.com/app/221100/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "801800": {
+    "id": "801800",
+    "name": "Atomfall",
+    "discount": 80,
+    "original": "\u00a344.99",
+    "final": "\u00a38.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801800/header.jpg?t=1776701587",
+    "url": "https://store.steampowered.com/app/801800/",
+    "categories": [
+      "Survival",
+      "FPS"
+    ]
+  },
+  "1172710": {
+    "id": "1172710",
+    "name": "Dune: Awakening",
+    "discount": 50,
+    "original": "\u00a341.99",
+    "final": "\u00a320.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1796810456",
+    "url": "https://store.steampowered.com/app/1172710/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "1808500": {
+    "id": "1808500",
+    "name": "ARC Raiders",
+    "discount": 50,
+    "original": "\u00a334.99",
+    "final": "\u00a317.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+    "url": "https://store.steampowered.com/app/1808500/",
+    "categories": [
+      "Survival"
+    ]
+  },
+  "632360": {
+    "id": "632360",
+    "name": "Risk of Rain 2",
+    "discount": 67,
+    "original": "\u00a319.99",
+    "final": "\u00a36.59",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
+    "url": "https://store.steampowered.com/app/632360/",
+    "categories": [
+      "Survival",
+      "Indie"
+    ]
+  },
+  "1091500": {
+    "id": "1091500",
+    "name": "Cyberpunk 2077",
+    "discount": 70,
+    "original": "\u00a349.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+    "url": "https://store.steampowered.com/app/1091500/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1285190": {
+    "id": "1285190",
+    "name": "Borderlands 4",
+    "discount": 67,
+    "original": "\u00a359.99",
+    "final": "\u00a319.79",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
+    "url": "https://store.steampowered.com/app/1285190/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "3164500": {
+    "id": "3164500",
+    "name": "Schedule I",
+    "discount": 40,
+    "original": "\u00a316.75",
+    "final": "\u00a310.05",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1785744977",
+    "url": "https://store.steampowered.com/app/3164500/",
+    "categories": [
+      "FPS",
+      "Indie"
+    ]
+  },
+  "1172620": {
+    "id": "1172620",
+    "name": "Sea of Thieves: 2026 Edition",
+    "discount": 75,
+    "original": "\u00a339.99",
+    "final": "\u00a39.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+    "url": "https://store.steampowered.com/app/1172620/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "377160": {
+    "id": "377160",
+    "name": "Fallout 4",
+    "discount": 75,
+    "original": "\u00a315.99",
+    "final": "\u00a33.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
+    "url": "https://store.steampowered.com/app/377160/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "784080": {
+    "id": "784080",
+    "name": "MechWarrior 5: Mercenaries",
+    "discount": 75,
+    "original": "\u00a324.99",
+    "final": "\u00a36.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784080/33d11250c669e8c755c12678d1ef401e70e1c4a5/header.jpg?t=1796937320",
+    "url": "https://store.steampowered.com/app/784080/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "227300": {
+    "id": "227300",
+    "name": "Euro Truck Simulator 2",
+    "discount": 75,
+    "original": "\u00a316.99",
+    "final": "\u00a34.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+    "url": "https://store.steampowered.com/app/227300/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "1145350": {
+    "id": "1145350",
+    "name": "Hades II",
+    "discount": 40,
+    "original": "\u00a324.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265",
+    "url": "https://store.steampowered.com/app/1145350/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "413150": {
+    "id": "413150",
+    "name": "Stardew Valley",
+    "discount": 40,
+    "original": "\u00a310.99",
+    "final": "\u00a36.59",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+    "url": "https://store.steampowered.com/app/413150/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "1313140": {
+    "id": "1313140",
+    "name": "Cult of the Lamb",
+    "discount": 60,
+    "original": "\u00a319.49",
+    "final": "\u00a37.79",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901",
+    "url": "https://store.steampowered.com/app/1313140/",
     "categories": [
       "Indie"
     ]
