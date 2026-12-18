@@ -1215,5 +1215,41 @@
     "categories": [
       "Indie"
     ]
+  },
+  "612880": {
+    "id": "612880",
+    "name": "Wolfenstein II: The New Colossus",
+    "discount": 92,
+    "original": "\u00a349.99",
+    "final": "\u00a33.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg?t=1750784115",
+    "url": "https://store.steampowered.com/app/612880/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1272080": {
+    "id": "1272080",
+    "name": "PAYDAY 3",
+    "discount": 50,
+    "original": "\u00a323.99",
+    "final": "\u00a311.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/084d685595c32bd752e0a49d217d47a1c788ef7d/header_alt_assets_9.jpg?t=1797524403",
+    "url": "https://store.steampowered.com/app/1272080/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "1066890": {
+    "id": "1066890",
+    "name": "Automobilista 2",
+    "discount": 50,
+    "original": "\u00a334.99",
+    "final": "\u00a317.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/4ec180b6bc16ce430f12bfbc88f420c93cb48313/header.jpg?t=1781533387",
+    "url": "https://store.steampowered.com/app/1066890/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
