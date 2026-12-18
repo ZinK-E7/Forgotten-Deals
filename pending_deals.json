@@ -1153,7 +1153,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
     "url": "https://store.steampowered.com/app/377160/",
     "categories": [
-      "FPS"
+      "FPS",
+      "Survival"
     ]
   },
   "784080": {
@@ -1248,6 +1249,54 @@
     "final": "\u00a317.49",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/4ec180b6bc16ce430f12bfbc88f420c93cb48313/header.jpg?t=1781533387",
     "url": "https://store.steampowered.com/app/1066890/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "753640": {
+    "id": "753640",
+    "name": "Outer Wilds",
+    "discount": 50,
+    "original": "\u00a319.99",
+    "final": "\u00a39.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+    "url": "https://store.steampowered.com/app/753640/",
+    "categories": [
+      "Horror"
+    ]
+  },
+  "3017860": {
+    "id": "3017860",
+    "name": "DOOM: The Dark Ages",
+    "discount": 50,
+    "original": "\u00a344.99",
+    "final": "\u00a322.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
+    "url": "https://store.steampowered.com/app/3017860/",
+    "categories": [
+      "FPS"
+    ]
+  },
+  "535930": {
+    "id": "535930",
+    "name": "Two Point Hospital",
+    "discount": 90,
+    "original": "\u00a324.99",
+    "final": "\u00a32.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/header.jpg?t=1763648286",
+    "url": "https://store.steampowered.com/app/535930/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "2442460": {
+    "id": "2442460",
+    "name": "Citizen Sleeper 2: Starward Vector",
+    "discount": 90,
+    "original": "\u00a322.49",
+    "final": "\u00a32.24",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg?t=1797545823",
+    "url": "https://store.steampowered.com/app/2442460/",
     "categories": [
       "Indie"
     ]
