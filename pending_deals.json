@@ -1302,5 +1302,17 @@
     "categories": [
       "Indie"
     ]
+  },
+  "2399420": {
+    "id": "2399420",
+    "name": "Le Mans Ultimate",
+    "discount": 45,
+    "original": "\u00a332.99",
+    "final": "\u00a318.14",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/f510badbf573eecdf529ae735a49331f4b9919be/header.jpg?t=1797506507",
+    "url": "https://store.steampowered.com/app/2399420/",
+    "categories": [
+      "Horror"
+    ]
   }
 }
