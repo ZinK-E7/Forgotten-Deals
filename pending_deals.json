@@ -1327,5 +1327,17 @@
     "categories": [
       "Horror"
     ]
+  },
+  "218620": {
+    "id": "218620",
+    "name": "PAYDAY 2",
+    "discount": 90,
+    "original": "\u00a37.99",
+    "final": "\u00a30.79",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/687224c82461927fd7acd91c4c3f9e9b515bd4f5/header_alt_assets_2.jpg?t=1797602975",
+    "url": "https://store.steampowered.com/app/218620/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
