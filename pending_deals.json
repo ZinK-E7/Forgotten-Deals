@@ -1352,5 +1352,17 @@
     "categories": [
       "Horror"
     ]
+  },
+  "2479810": {
+    "id": "2479810",
+    "name": "Gray Zone Warfare",
+    "discount": 35,
+    "original": "\u00a334.99",
+    "final": "\u00a322.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/50e2f4a617bf9cf4629b920a240c57cd2ece57dc/header_alt_assets_8.jpg?t=1797530708",
+    "url": "https://store.steampowered.com/app/2479810/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
