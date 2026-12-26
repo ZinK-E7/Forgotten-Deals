@@ -1377,5 +1377,17 @@
       "Horror",
       "Indie"
     ]
+  },
+  "244210": {
+    "id": "244210",
+    "name": "Assetto Corsa",
+    "discount": 75,
+    "original": "\u00a315.49",
+    "final": "\u00a33.87",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663",
+    "url": "https://store.steampowered.com/app/244210/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
