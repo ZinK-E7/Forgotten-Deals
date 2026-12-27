@@ -1413,5 +1413,17 @@
     "categories": [
       "Indie"
     ]
+  },
+  "1874880": {
+    "id": "1874880",
+    "name": "Arma Reforger",
+    "discount": 35,
+    "original": "\u00a332.99",
+    "final": "\u00a321.44",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg?t=1793882747",
+    "url": "https://store.steampowered.com/app/1874880/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
