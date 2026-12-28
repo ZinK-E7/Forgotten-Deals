@@ -1425,5 +1425,17 @@
     "categories": [
       "FPS"
     ]
+  },
+  "2840770": {
+    "id": "2840770",
+    "name": "Avatar: Frontiers of Pandora\u2122",
+    "discount": 50,
+    "original": "\u00a324.99",
+    "final": "\u00a312.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840770/27aa6d8f9c3f11dc93a557164d30a9ba08a7c46a/header.jpg?t=1778598692",
+    "url": "https://store.steampowered.com/app/2840770/",
+    "categories": [
+      "FPS"
+    ]
   }
 }
