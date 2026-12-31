@@ -1474,5 +1474,41 @@
     "categories": [
       "Indie"
     ]
+  },
+  "1211630": {
+    "id": "1211630",
+    "name": "The Jackbox Party Pack 7",
+    "discount": 45,
+    "original": "\u00a324.99",
+    "final": "\u00a313.74",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/header.jpg?t=1728584652",
+    "url": "https://store.steampowered.com/app/1211630/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "434170": {
+    "id": "434170",
+    "name": "The Jackbox Party Pack 3",
+    "discount": 40,
+    "original": "\u00a320.99",
+    "final": "\u00a312.59",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/434170/header.jpg?t=1728584278",
+    "url": "https://store.steampowered.com/app/434170/",
+    "categories": [
+      "Indie"
+    ]
+  },
+  "4704690": {
+    "id": "4704690",
+    "name": "MECCHA CHAMELEON",
+    "discount": 40,
+    "original": "\u00a35.29",
+    "final": "\u00a33.17",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
+    "url": "https://store.steampowered.com/app/4704690/",
+    "categories": [
+      "Indie"
+    ]
   }
 }
