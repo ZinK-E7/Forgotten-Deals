@@ -1,8 +1,6 @@
-
 import re
 import json
 import time
-import html
 import urllib.parse
 import urllib.request
 
@@ -10,10 +8,10 @@ STATE_FILE = "posted_deals.json"
 PENDING_FILE = "pending_deals.json"
 
 TAGS = {
-    "Horror": 1667,
     "Survival": 1662,
-    "FPS": 1663,
     "Indie": 492,
+    "Horror": 1667,
+    "Action": 19,
 }
 
 MIN_DISCOUNT = 35
@@ -100,7 +98,7 @@ def get_app_id(item):
     logo = item.get("logo", "")
 
     match = re.search(
-        r"/apps/(\d+)/",
+        r"/apps/(\\d+)/",
         logo
     )
 
@@ -164,7 +162,7 @@ def main():
     total_found = 0
 
     for category, tag_id in TAGS.items():
-        print(f"\nSearching {category} deals...")
+        print(f"\\nSearching {category} deals...")
 
         items = steam_search(tag_id)
 
@@ -218,7 +216,7 @@ def main():
 
     save_json(PENDING_FILE, pending)
 
-    print("\n----------------------------")
+    print("\\n----------------------------")
     print(f"New qualifying results: {total_found}")
     print(f"Deals waiting for Friday: {len(pending)}")
     print("----------------------------")
