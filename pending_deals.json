@@ -111,18 +111,6 @@
       "FPS"
     ]
   },
-  "3596700": {
-    "id": "3596700",
-    "name": "TerraTech Legion",
-    "discount": 50,
-    "original": "\u00a38.99",
-    "final": "\u00a34.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3596700/6a5838a34dd62e8cd4d5289ea5f55cf0a6908c62/header_alt_assets_3.jpg?t=1796220023",
-    "url": "https://store.steampowered.com/app/3596700/",
-    "categories": [
-      "Survival"
-    ]
-  },
   "1385380": {
     "id": "1385380",
     "name": "Across the Obelisk",
@@ -410,19 +398,6 @@
       "Indie"
     ]
   },
-  "3645890": {
-    "id": "3645890",
-    "name": "GONE Fishing",
-    "discount": 50,
-    "original": "\u00a37.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645890/ccf41cdf893f47a5a692f05e2344df5e2fdeb3d9/header_alt_assets_0.jpg?t=1792492815",
-    "url": "https://store.steampowered.com/app/3645890/",
-    "categories": [
-      "Indie",
-      "Horror"
-    ]
-  },
   "726840": {
     "id": "726840",
     "name": "City Game Studio: Your Game Dev Adventure Begins",
@@ -431,18 +406,6 @@
     "final": "\u00a34.79",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
     "url": "https://store.steampowered.com/app/726840/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "4167640": {
-    "id": "4167640",
-    "name": "Horde of Distraction",
-    "discount": 40,
-    "original": "\u00a36.50",
-    "final": "\u00a33.90",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/bcfd4c3635ab52967490e84b87761f0229e5dc47/header.jpg?t=1796411132",
-    "url": "https://store.steampowered.com/app/4167640/",
     "categories": [
       "Indie"
     ]
@@ -497,19 +460,6 @@
       "Horror",
       "Survival",
       "FPS",
-      "Indie"
-    ]
-  },
-  "108600": {
-    "id": "108600",
-    "name": "Project Zomboid",
-    "discount": 40,
-    "original": "\u00a322.49",
-    "final": "\u00a313.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-    "url": "https://store.steampowered.com/app/108600/",
-    "categories": [
-      "Survival",
       "Indie"
     ]
   },
@@ -625,18 +575,6 @@
       "Indie"
     ]
   },
-  "2399830": {
-    "id": "2399830",
-    "name": "ARK: Survival Ascended",
-    "discount": 75,
-    "original": "\u00a337.99",
-    "final": "\u00a39.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
-    "url": "https://store.steampowered.com/app/2399830/",
-    "categories": [
-      "Survival"
-    ]
-  },
   "3008130": {
     "id": "3008130",
     "name": "Dying Light: The Beast",
@@ -645,18 +583,6 @@
     "final": "\u00a322.49",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header.jpg?t=1794831213",
     "url": "https://store.steampowered.com/app/3008130/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "1092790": {
-    "id": "1092790",
-    "name": "Inscryption",
-    "discount": 75,
-    "original": "\u00a316.79",
-    "final": "\u00a34.19",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
-    "url": "https://store.steampowered.com/app/1092790/",
     "categories": [
       "Horror"
     ]
@@ -712,18 +638,6 @@
       "Horror"
     ]
   },
-  "2272250": {
-    "id": "2272250",
-    "name": "Forgive Me Father 2",
-    "discount": 75,
-    "original": "\u00a320.99",
-    "final": "\u00a35.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272250/header.jpg?t=1789131266",
-    "url": "https://store.steampowered.com/app/2272250/",
-    "categories": [
-      "FPS"
-    ]
-  },
   "3241660": {
     "id": "3241660",
     "name": "R.E.P.O.",
@@ -751,18 +665,6 @@
       "Indie"
     ]
   },
-  "2221490": {
-    "id": "2221490",
-    "name": "Tom Clancy\u2019s The Division\u00ae 2",
-    "discount": 75,
-    "original": "\u00a324.99",
-    "final": "\u00a36.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221490/435c1429d764a6a05a0dd3564f3d23c469656338/header_alt_assets_14.jpg?t=1796292334",
-    "url": "https://store.steampowered.com/app/2221490/",
-    "categories": [
-      "Survival"
-    ]
-  },
   "8870": {
     "id": "8870",
     "name": "BioShock Infinite: Legacy Edition",
@@ -785,18 +687,6 @@
     "url": "https://store.steampowered.com/app/4001890/",
     "categories": [
       "FPS",
-      "Indie"
-    ]
-  },
-  "5458740": {
-    "id": "5458740",
-    "name": "DataCenter Tycoon",
-    "discount": 40,
-    "original": "\u00a38.99",
-    "final": "\u00a35.39",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796921985",
-    "url": "https://store.steampowered.com/app/5458740/",
-    "categories": [
       "Indie"
     ]
   },
@@ -849,18 +739,6 @@
       "FPS"
     ]
   },
-  "1149460": {
-    "id": "1149460",
-    "name": "ICARUS",
-    "discount": 90,
-    "original": "\u00a331.99",
-    "final": "\u00a33.19",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-    "url": "https://store.steampowered.com/app/1149460/",
-    "categories": [
-      "Survival"
-    ]
-  },
   "1601580": {
     "id": "1601580",
     "name": "Frostpunk 2",
@@ -895,30 +773,6 @@
     "url": "https://store.steampowered.com/app/1601570/",
     "categories": [
       "Survival"
-    ]
-  },
-  "704850": {
-    "id": "704850",
-    "name": "Thief Simulator",
-    "discount": 91,
-    "original": "\u00a316.75",
-    "final": "\u00a31.50",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704850/header.jpg?t=1797326445",
-    "url": "https://store.steampowered.com/app/704850/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "1190000": {
-    "id": "1190000",
-    "name": "Car Mechanic Simulator 2021",
-    "discount": 90,
-    "original": "\u00a320.99",
-    "final": "\u00a32.09",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/header.jpg?t=1797264385",
-    "url": "https://store.steampowered.com/app/1190000/",
-    "categories": [
-      "Indie"
     ]
   },
   "3710840": {
@@ -958,19 +812,6 @@
       "FPS"
     ]
   },
-  "1361210": {
-    "id": "1361210",
-    "name": "Warhammer 40,000: Darktide",
-    "discount": 75,
-    "original": "\u00a332.99",
-    "final": "\u00a38.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
-    "url": "https://store.steampowered.com/app/1361210/",
-    "categories": [
-      "Horror",
-      "FPS"
-    ]
-  },
   "250900": {
     "id": "250900",
     "name": "The Binding of Isaac: Rebirth",
@@ -982,19 +823,6 @@
     "categories": [
       "Horror",
       "Indie"
-    ]
-  },
-  "1326470": {
-    "id": "1326470",
-    "name": "Sons Of The Forest",
-    "discount": 73,
-    "original": "\u00a324.99",
-    "final": "\u00a36.74",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-    "url": "https://store.steampowered.com/app/1326470/",
-    "categories": [
-      "Horror",
-      "Survival"
     ]
   },
   "2947440": {
@@ -1046,19 +874,6 @@
       "Horror",
       "FPS",
       "Survival"
-    ]
-  },
-  "801800": {
-    "id": "801800",
-    "name": "Atomfall",
-    "discount": 80,
-    "original": "\u00a344.99",
-    "final": "\u00a38.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801800/header.jpg?t=1776701587",
-    "url": "https://store.steampowered.com/app/801800/",
-    "categories": [
-      "Survival",
-      "FPS"
     ]
   },
   "1172710": {
@@ -1135,55 +950,6 @@
       "Indie"
     ]
   },
-  "1172620": {
-    "id": "1172620",
-    "name": "Sea of Thieves: 2026 Edition",
-    "discount": 75,
-    "original": "\u00a339.99",
-    "final": "\u00a39.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-    "url": "https://store.steampowered.com/app/1172620/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "377160": {
-    "id": "377160",
-    "name": "Fallout 4",
-    "discount": 75,
-    "original": "\u00a315.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
-    "url": "https://store.steampowered.com/app/377160/",
-    "categories": [
-      "FPS",
-      "Survival"
-    ]
-  },
-  "784080": {
-    "id": "784080",
-    "name": "MechWarrior 5: Mercenaries",
-    "discount": 75,
-    "original": "\u00a324.99",
-    "final": "\u00a36.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784080/33d11250c669e8c755c12678d1ef401e70e1c4a5/header.jpg?t=1796937320",
-    "url": "https://store.steampowered.com/app/784080/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "227300": {
-    "id": "227300",
-    "name": "Euro Truck Simulator 2",
-    "discount": 75,
-    "original": "\u00a316.99",
-    "final": "\u00a34.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
-    "url": "https://store.steampowered.com/app/227300/",
-    "categories": [
-      "Indie"
-    ]
-  },
   "1145350": {
     "id": "1145350",
     "name": "Hades II",
@@ -1218,18 +984,6 @@
     "url": "https://store.steampowered.com/app/1313140/",
     "categories": [
       "Indie"
-    ]
-  },
-  "612880": {
-    "id": "612880",
-    "name": "Wolfenstein II: The New Colossus",
-    "discount": 92,
-    "original": "\u00a349.99",
-    "final": "\u00a33.99",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg?t=1750784115",
-    "url": "https://store.steampowered.com/app/612880/",
-    "categories": [
-      "FPS"
     ]
   },
   "1272080": {
@@ -1281,30 +1035,6 @@
       "FPS"
     ]
   },
-  "535930": {
-    "id": "535930",
-    "name": "Two Point Hospital",
-    "discount": 90,
-    "original": "\u00a324.99",
-    "final": "\u00a32.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/header.jpg?t=1763648286",
-    "url": "https://store.steampowered.com/app/535930/",
-    "categories": [
-      "Indie"
-    ]
-  },
-  "2442460": {
-    "id": "2442460",
-    "name": "Citizen Sleeper 2: Starward Vector",
-    "discount": 90,
-    "original": "\u00a322.49",
-    "final": "\u00a32.24",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg?t=1797545823",
-    "url": "https://store.steampowered.com/app/2442460/",
-    "categories": [
-      "Indie"
-    ]
-  },
   "2399420": {
     "id": "2399420",
     "name": "Le Mans Ultimate",
@@ -1325,30 +1055,6 @@
     "final": "\u00a33.96",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1797261619",
     "url": "https://store.steampowered.com/app/3527290/",
-    "categories": [
-      "Horror"
-    ]
-  },
-  "218620": {
-    "id": "218620",
-    "name": "PAYDAY 2",
-    "discount": 90,
-    "original": "\u00a37.99",
-    "final": "\u00a30.79",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/687224c82461927fd7acd91c4c3f9e9b515bd4f5/header_alt_assets_2.jpg?t=1797602975",
-    "url": "https://store.steampowered.com/app/218620/",
-    "categories": [
-      "FPS"
-    ]
-  },
-  "264710": {
-    "id": "264710",
-    "name": "Subnautica",
-    "discount": 75,
-    "original": "\u00a325.99",
-    "final": "\u00a36.49",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1797241335",
-    "url": "https://store.steampowered.com/app/264710/",
     "categories": [
       "Horror"
     ]
@@ -1375,18 +1081,6 @@
     "url": "https://store.steampowered.com/app/1332010/",
     "categories": [
       "Horror",
-      "Indie"
-    ]
-  },
-  "244210": {
-    "id": "244210",
-    "name": "Assetto Corsa",
-    "discount": 75,
-    "original": "\u00a315.49",
-    "final": "\u00a33.87",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663",
-    "url": "https://store.steampowered.com/app/244210/",
-    "categories": [
       "Indie"
     ]
   },
