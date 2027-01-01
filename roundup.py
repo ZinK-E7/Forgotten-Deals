@@ -148,10 +148,9 @@ def main():
     event = os.environ.get("GITHUB_EVENT_NAME", "")
     now = datetime.now(ZoneInfo("Europe/London"))
 
-    if event != "workflow_dispatch":
-        if now.weekday() != 4 or now.hour != 12:
-            print("Not Friday at UK lunchtime. Skipping.")
-            return
+    if event != "workflow_dispatch" and now.weekday() != 4:
+        print("Not Friday in the UK. Skipping scheduled roundup.")
+        return
 
     pending = load_json(PENDING_FILE, {})
     posted = set(load_json(STATE_FILE, []))
