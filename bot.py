@@ -98,7 +98,7 @@ def get_app_id(item):
     logo = item.get("logo", "")
 
     match = re.search(
-        r"/apps/(\\d+)/",
+        r"/apps/(\d+)/",
         logo
     )
 
