@@ -3,7 +3,7 @@ name: Forgotten Deals Friday Roundup
 
 on:
   schedule:
-    - cron: "0 11,12 * * 5"
+    - cron: "0 11 * * 5"  # 11:00 UTC; 11:00 UK in winter, 12:00 UK in summer
   workflow_dispatch:
 
 permissions:
