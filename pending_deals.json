@@ -170,7 +170,8 @@
     "url": "https://store.steampowered.com/app/381210/",
     "categories": [
       "Horror",
-      "Survival"
+      "Survival",
+      "Action"
     ]
   },
   "3764200": {
@@ -183,7 +184,8 @@
     "url": "https://store.steampowered.com/app/3764200/",
     "categories": [
       "Horror",
-      "FPS"
+      "FPS",
+      "Action"
     ]
   },
   "1430190": {
@@ -662,7 +664,8 @@
     "categories": [
       "Survival",
       "FPS",
-      "Indie"
+      "Indie",
+      "Action"
     ]
   },
   "8870": {
@@ -809,7 +812,8 @@
     "url": "https://store.steampowered.com/app/1144200/",
     "categories": [
       "Horror",
-      "FPS"
+      "FPS",
+      "Action"
     ]
   },
   "250900": {
@@ -885,7 +889,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1796810456",
     "url": "https://store.steampowered.com/app/1172710/",
     "categories": [
-      "Survival"
+      "Survival",
+      "Action"
     ]
   },
   "1808500": {
@@ -922,7 +927,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "url": "https://store.steampowered.com/app/1091500/",
     "categories": [
-      "FPS"
+      "FPS",
+      "Action"
     ]
   },
   "1285190": {
@@ -934,7 +940,8 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
     "url": "https://store.steampowered.com/app/1285190/",
     "categories": [
-      "FPS"
+      "FPS",
+      "Action"
     ]
   },
   "3164500": {
@@ -947,7 +954,8 @@
     "url": "https://store.steampowered.com/app/3164500/",
     "categories": [
       "FPS",
-      "Indie"
+      "Indie",
+      "Action"
     ]
   },
   "1145350": {
@@ -1203,6 +1211,114 @@
     "url": "https://store.steampowered.com/app/4704690/",
     "categories": [
       "Indie"
+    ]
+  },
+  "1245620": {
+    "id": "1245620",
+    "name": "ELDEN RING",
+    "discount": 35,
+    "original": "\u00a349.99",
+    "final": "\u00a332.49",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "url": "https://store.steampowered.com/app/1245620/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "990080": {
+    "id": "990080",
+    "name": "Hogwarts Legacy",
+    "discount": 90,
+    "original": "\u00a349.99",
+    "final": "\u00a34.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+    "url": "https://store.steampowered.com/app/990080/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "3768760": {
+    "id": "3768760",
+    "name": "007 First Light",
+    "discount": 50,
+    "original": "\u00a359.99",
+    "final": "\u00a329.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
+    "url": "https://store.steampowered.com/app/3768760/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "1771300": {
+    "id": "1771300",
+    "name": "Kingdom Come: Deliverance II",
+    "discount": 70,
+    "original": "\u00a349.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
+    "url": "https://store.steampowered.com/app/1771300/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "3240220": {
+    "id": "3240220",
+    "name": "Grand Theft Auto V Enhanced",
+    "discount": 50,
+    "original": "\u00a329.99",
+    "final": "\u00a314.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+    "url": "https://store.steampowered.com/app/3240220/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "2183900": {
+    "id": "2183900",
+    "name": "Warhammer 40,000: Space Marine 2",
+    "discount": 76,
+    "original": "\u00a354.99",
+    "final": "\u00a313.19",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+    "url": "https://store.steampowered.com/app/2183900/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "1142710": {
+    "id": "1142710",
+    "name": "Total War: WARHAMMER III",
+    "discount": 90,
+    "original": "\u00a349.99",
+    "final": "\u00a34.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/9811833f414031062ba0ce03a76cf4a585be7842/header.jpg?t=1797961329",
+    "url": "https://store.steampowered.com/app/1142710/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "394360": {
+    "id": "394360",
+    "name": "Hearts of Iron IV",
+    "discount": 70,
+    "original": "\u00a341.99",
+    "final": "\u00a312.59",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
+    "url": "https://store.steampowered.com/app/394360/",
+    "categories": [
+      "Action"
+    ]
+  },
+  "1817070": {
+    "id": "1817070",
+    "name": "Marvel\u2019s Spider-Man Remastered",
+    "discount": 60,
+    "original": "\u00a349.99",
+    "final": "\u00a319.99",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+    "url": "https://store.steampowered.com/app/1817070/",
+    "categories": [
+      "Action"
     ]
   }
 }
